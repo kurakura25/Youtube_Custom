@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube Custom</string>
+    <string name="app_version">1.0.0</string>
+    <string name="share_video_title">Chia sẻ video</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_shorts">Shorts</string>
+    <string name="nav_subscriptions">Đăng ký</string>
+    <string name="nav_library">Thư viện</string>
+    <string name="nav_profile">Hồ sơ</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Custom",
+  "description": "Ứng dụng Android YouTube Custom (Kotlin & Jetpack Compose) kèm bản xem trước tương tác trên web với đầy đủ 7 màn hình, chế độ Sáng/Tối và lưu trữ cục bộ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
