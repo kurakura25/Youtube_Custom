@@ -37,13 +37,12 @@
 
 | Trường thông tin | Nội dung |
 | --- | --- |
-| **Họ và tên** | [NHẬP HỌ TÊN] |
-| **Mã sinh viên** | [NHẬP MSSV] |
+| **Họ và tên** | Từ Văn Hải |
+| **Mã sinh viên** | K235480106022 |
 | **Lớp** | 59KMT |
 | **Học phần** | Phát triển ứng dụng trên thiết bị di động (Android) |
 | **Mã học phần** | TEE0419 |
 
-> Vui lòng cập nhật trực tiếp Họ và tên cùng Mã sinh viên của bạn trước khi nộp bài.
 
 ---
 
