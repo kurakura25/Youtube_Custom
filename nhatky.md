@@ -4,23 +4,52 @@
 
 ---
 
+
+
 ## 1. Ý tưởng ban đầu
 
 - Mục tiêu: Xây dựng một ứng dụng Android mô phỏng nền tảng xem video với thương hiệu riêng **YouTube Custom**, có giao diện hiện đại theo Material Design 3 (tông đỏ, trắng, đen, hỗ trợ Light/Dark Mode), hoàn toàn bằng tiếng Việt.
 - Phạm vi cốt lõi: Đảm bảo 7 màn hình tương tác thật (`Home`, `Search`, `VideoDetail`, `Shorts`, `Subscriptions`, `Library`, `Profile`), tối thiểu 15 video mẫu, 8 kênh, 10 bình luận, không phụ thuộc API YouTube thật hay Backend.
-- Ảnh minh họa (nếu có): `![Phác thảo ý tưởng ban đầu](images/home.png)` *(cập nhật ảnh thật sau khi chụp)*
+
 
 ## 2. Quá trình xây dựng prompt
 
 - Xác định rõ thông tin dự án: Application ID `com.example.youtube_custom`, Kotlin + Jetpack Compose, kiến trúc MVVM đơn giản, lưu trữ cục bộ bằng DataStore Preferences.
 - Cụ thể hóa từng màn hình, từng nút chức năng (không để nút trang trí), cấu trúc thư mục mã nguồn và yêu cầu chất lượng.
-- Bổ sung yêu cầu viết tài liệu `README.md`, `nhatky.md` và không tự ý điền thông tin cá nhân chưa được cung cấp.
 
+Xây dựng prompt
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b823b363-70fa-44d0-ba90-e73a60f087fe" />
+
+Đưa ý tưởng và các yêu cầu vào một công cụ AI (ChatGPT, Claude, Gemini…).
+
+Mô tả rõ yêu cầu về giao diện, luật chơi hoặc chức năng, và các yêu cầu khác.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/d57f7e8e-1115-4e2c-8e99-7594a03573bb" />
+
+Trao đổi qua lại để tinh chỉnh, cho đến khi có một prompt hoàn chỉnh dùng cho Google AI Studio.
+
+
+ 
 ## 3. Quá trình sử dụng Google AI Studio
 
 - Khởi tạo dự án **YouTube Custom** thông qua mô tả yêu cầu chi tiết và kế hoạch triển khai (`implementation_plan.md`).
 - Rà soát phương án giao nhận kép: tạo song song mã nguồn Android Studio Kotlin/Compose đầy đủ cùng bản xem trước tương tác trên web để dễ kiểm tra luồng nghiệp vụ và giao diện trực quan trước khi đưa sang Android Studio.
-- Ảnh minh họa (nếu có): *(chèn ảnh quá trình làm việc trên Google AI Studio vào thư mục `images/`)*
+
+
+Sinh mã nguồn bằng Google AI Studio
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/e8fbbe75-0623-47b6-81a7-91fd498a8faa" />
+
+Dán prompt đã tinh chỉnh vào AI Studio.
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/1ff14d8a-76dd-4a67-924c-8f609632b7c7" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/01e35b81-a600-4833-bf05-11717fc2c3a5" />
+
+Cho AI Studio sinh mã nguồn ứng dụng và file README.md giới thiệu dự án và tác giả.
+
+
 
 ## 4. Quá trình tạo mã nguồn
 
@@ -34,25 +63,58 @@
 
 ## 5. Quá trình đưa mã nguồn lên GitHub
 
-- **Trạng thái:** Chưa thực hiện / Cần cập nhật sau khi đẩy lên GitHub.
 - Các bước dự kiến:
   1. Tạo repository mới trên GitHub.
   2. Chạy `git init`, `git add .`, `git commit -m "Initial commit: YouTube Custom Android app"`.
   3. Liên kết remote và đẩy nhánh chính lên GitHub.
-- Ảnh minh họa (chèn sau khi hoàn tất): *(ví dụ: `images/github-repo.png`)*
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/13dcf264-e527-4bef-924a-ed8daab62bcc" />
+
+Đăng nhập tài khoản
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/fb1c4d2f-719c-481d-8095-01bfdd23ac5c" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/9bddcbd2-9f99-48d6-b703-93be0c378c17" />
+
+Tạo repo và kết nối
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/c7a7cd88-04b6-4c1e-a928-5e11322b1ff2" />
+
+Push mã nguồn lên GitHub.
 
 ## 6. Quá trình mở dự án bằng Android Studio
 
-- **Trạng thái:** Chưa kiểm chứng thực tế trên máy cá nhân (môi trường tạo mã hiện tại là sandbox web, không chạy Android Studio GUI).
 - Các bước cần thực hiện và chụp minh chứng:
   1. Mở thư mục gốc bằng Android Studio (cần JDK 17 và Android SDK API 35).
   2. Chờ Gradle Sync hoàn tất và kiểm tra không có lỗi dependency.
   3. Nếu thiếu `gradlew` / `gradle-wrapper.jar`, để Android Studio tự tạo Wrapper khi Sync hoặc Build.
-- Ảnh minh họa (chèn sau khi hoàn tất): *(ví dụ: `images/android-studio-sync.png`)*
+
+## Bước 1: Cài đặt Android Studio
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/2cb2ff7d-fbfe-41f4-9ae7-04ca58d34356" />
+
+Tải và cài đặt phiên bản Android Studio mới nhất từ trang chủ Google Developers, kèm Android SDK API 35 và JDK 17 (tích hợp sẵn trong Android Studio).
+
+### Bước 2: Clone repository từ GitHub
+```bash
+git clone https://github.com/kurakura25/Youtube_Custom
+
+cd Youtube_Custom
+```
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/dcc4cedb-6b89-44ea-9066-71214ec6347f" />
+
+### Bước 3: Mở dự án và đồng bộ Gradle
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/40228d8d-72a0-4150-8c1c-c4dfa2f53f53" />
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/cb00be75-6c5d-4455-a67c-cfbd42738848" />
+
 
 ## 7. Quá trình biên dịch APK
 
-- **Trạng thái:** Chưa biên dịch file `app-debug.apk` thực tế trong môi trường sandbox này.
 - Lệnh biên dịch dự kiến khi mở trên máy cá nhân:
   ```bash
   ./gradlew assembleDebug
