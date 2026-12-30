@@ -1,7 +1,5 @@
 # Nhật ký thực hiện dự án — YouTube Custom
 
-> Tài liệu này ghi nhận trung thực tiến trình thiết kế và xây dựng ứng dụng Android **YouTube Custom** (`com.example.youtube_custom`) phục vụ học phần **TEE0419** (Lớp **59KMT**). Các bước cần thực hiện trên máy cá nhân (Android Studio, biên dịch APK, chạy Emulator/điện thoại thật, đẩy mã nguồn lên GitHub) được ghi rõ trạng thái chưa kiểm chứng để sinh viên cập nhật kèm minh chứng thực tế sau khi hoàn tất.
-
 ---
 
 
@@ -115,24 +113,47 @@ cd Youtube_Custom
 
 ## 7. Quá trình biên dịch APK
 
-- Lệnh biên dịch dự kiến khi mở trên máy cá nhân:
-  ```bash
-  ./gradlew assembleDebug
-  ```
-- Đầu ra kỳ vọng: `app/build/outputs/apk/debug/app-debug.apk`.
-- Ảnh minh họa (chèn sau khi hoàn tất): *(ví dụ: `images/build-apk-success.png`)*
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/88d3d8dc-4a15-4edf-82ee-bfb4b6f81448" />
 
-## 8. Quá trình chạy thử trên Android Emulator hoặc điện thoại thật
+Biên dịch thành file APK
 
-- **Trạng thái:** Chưa chạy thử trên Android Emulator hoặc điện thoại Android vật lý trong môi trường này.
-- Danh sách ảnh cần chụp và lưu vào thư mục `images/` sau khi chạy thật:
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/e91d4770-bc52-42eb-934d-09a3e322df06" />
+
+Chuyển APK lên máy ảo
+
+## 8. Quá trình chạy thử trên Android Emulator (máy ảo)
+
+
+
   - `images/home.png` — Trang chủ
+
+ <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/57a8e3c5-5fb5-44e2-99a0-4ab4110fb1c6" />
+  
   - `images/search.png` — Tìm kiếm
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/aa29aba0-9d0d-4814-9724-c4e46c810bfc" />
+
+  
   - `images/video-detail.png` — Xem chi tiết video
+ <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/e4641a03-4a69-42d3-879a-3528e9e441ae" />
+
+  
+ 
   - `images/shorts.png` — Shorts
+ <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/45ed3a19-697d-415f-836f-486074c09e00" />
+
+  
   - `images/subscription.png` — Đăng ký
+  <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f12c2393-211e-4a39-a678-cde51f79c6e6" />
+
+  
   - `images/library.png` — Thư viện
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/3b6eff7e-031e-43ae-a4f7-8564614b772a" />
+
   - `images/profile.png` — Hồ sơ cá nhân
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/3b162d52-1e58-41e7-bae3-01211bc1693f" />
 
 ## 9. Đánh giá kết quả và khó khăn gặp phải
 
@@ -142,6 +163,5 @@ cd Youtube_Custom
 - Bản xem trước web tương tác trực tiếp đã sẵn sàng để trình diễn nhanh các luồng giao diện và chế độ Sáng/Tối.
 
 ### Hạn chế & việc cần hoàn thiện thêm
-- Cần mở trực tiếp bằng Android Studio trên máy cá nhân để chạy Gradle Sync, kiểm tra biên dịch Kotlin thực tế, sinh file `app-debug.apk` và chụp đủ 7 ảnh màn hình thật vào thư mục `images/`.
+
 - Trình phát video hiện hoạt động ở chế độ mô phỏng an toàn để tránh lỗi đường dẫn video mạng bị chặn hoặc mất kết nối; có thể nâng cấp lên Media3/ExoPlayer ở phiên bản sau.
-- Cần cập nhật thông tin cá nhân (`[NHẬP HỌ TÊN]`, `[NHẬP MSSV]`) trong `README.md` trước khi nộp học phần.
