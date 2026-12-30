@@ -18,7 +18,7 @@
 10. [Kiến trúc hệ thống](#10-kiến-trúc-hệ-thống)
 11. [Giới hạn của ứng dụng](#11-giới-hạn-của-ứng-dụng)
 12. [Hướng phát triển](#12-hướng-phát-triển)
-13. [Giấy phép](#13-giấy-phép)
+
 
 ---
 
@@ -83,17 +83,39 @@
 
 ## 5. Giao diện ứng dụng
 
-> Hiện chưa có ảnh chụp màn hình thật từ Android Emulator / thiết bị Android trong kho lưu trữ. Sau khi chạy ứng dụng bằng Android Studio, hãy chụp màn hình và đặt ảnh đúng tên vào thư mục `images/` theo danh sách dưới đây.
+Trang chủ (Home) 
 
-| Màn hình | Ảnh chụp màn hình (đường dẫn tương đối) |
-| --- | --- |
-| Trang chủ (Home) | ![Màn hình Trang chủ](images/home.png) |
-| Tìm kiếm (Search) | ![Màn hình Tìm kiếm](images/search.png) |
-| Xem video (Video Detail) | ![Màn hình Xem video](images/video-detail.png) |
-| Shorts | ![Màn hình Shorts](images/shorts.png) |
-| Đăng ký (Subscriptions) | ![Màn hình Đăng ký](images/subscription.png) |
-| Thư viện (Library) | ![Màn hình Thư viện](images/library.png) |
-| Hồ sơ cá nhân (Profile) | ![Màn hình Hồ sơ](images/profile.png) |
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/3433ac0e-d647-4236-afe4-1db6946778de" />
+
+Tìm kiếm (Search) 
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/634f2179-1813-4578-87ed-1fabe039dfd2" />
+
+Xem video (Video Detail)
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/5c492589-665f-48de-8e57-30a5c4288680" />
+
+Shorts 
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/804e7335-e80f-405c-b084-bffefee58801" />
+
+Đăng ký (Subscriptions) 
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a87d6841-ec3f-4912-b9c2-b9f213fe3a39" />
+
+Thư viện (Library) 
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/b47da3e9-229c-4ad6-8e75-10041d9013c2" />
+
+Hồ sơ cá nhân (Profile) 
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/dcd7a984-6379-4ef8-9597-052087b7c2b5" />
 
 ---
 
@@ -126,8 +148,8 @@ Tải và cài đặt phiên bản Android Studio mới nhất từ trang chủ 
 
 ### Bước 2: Clone repository từ GitHub
 ```bash
-git clone <URL_REPOSITORY_CUA_BAN>
-cd <TEN_THU_MUC_DU_AN>
+git clone https://github.com/kurakura25/Youtube_Custom
+cd https://github.com/kurakura25/Youtube_Custom
 ```
 
 ### Bước 3: Mở dự án và đồng bộ Gradle
@@ -219,6 +241,3 @@ Local Data (SampleDataSource)   Local Storage (LocalPreferencesDataStore)
 
 ---
 
-## 13. Giấy phép
-
-Dự án được thực hiện phục vụ mục đích **học tập, nghiên cứu và thực hành** trong khuôn khổ học phần Phát triển ứng dụng trên thiết bị di động (Android — `TEE0419`). Không sử dụng cho mục đích thương mại.
