@@ -123,6 +123,10 @@ Chuyển APK lên máy ảo
 
 ## 8. Quá trình chạy thử trên Android Emulator (máy ảo)
 
+Cài đặt máy ảo
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/91662f68-67cf-4478-aa56-c8de2ff0b488" />
 
 
   - `images/home.png` — Trang chủ
